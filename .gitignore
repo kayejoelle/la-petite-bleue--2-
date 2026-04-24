@@ -1,0 +1,11 @@
+node_modules
+dist
+.vercel
+.output
+.vinxi
+.tanstack
+src/routeTree.gen.ts
+.env
+.env.local
+.DS_Store
+*.log
